@@ -1,0 +1,46 @@
+{
+  entities: {
+    questions: {
+      1: {
+        id: 1,
+        body: "Should I learn javascript or ruby?",
+        authorId: 9,
+        answererIds: [55],
+      },
+      2: {
+        id: 2,
+        body: "What SSD should I buy?",
+        authorId: 55,
+        answererIds: [],
+      },
+      3: {
+        id: 3,
+        body: "What should I do during quarantine?",
+        authorId: 55,
+        answererIds: [9],
+      }
+    },
+    users: {
+      9: {
+        id: 9,
+        username: "kg9",
+        authoredQuestionIds: [1],
+        answeredStoryIds: [3],       
+      },
+      55: {
+        id: 55,
+        username: "app55",
+        authoredStoryIds: [2, 3],
+        answeredStoryIds: [1], 
+      }
+    },
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    quesstionForm: ["Question cannot be blank"],
+  },
+  session: { currentUserId: 55 }
+}
