@@ -25,13 +25,13 @@
         id: 9,
         username: "kg9",
         authoredQuestionIds: [1],
-        answeredStoryIds: [3],       
+        answeredQuestionIds: [3],       
       },
       55: {
         id: 55,
         username: "app55",
         authoredStoryIds: [2, 3],
-        answeredStoryIds: [1], 
+        answeredQuestionIds: [1], 
       }
     },
   },
