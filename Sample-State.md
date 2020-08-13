@@ -36,6 +36,42 @@
         answeredQuestionIds: [1], 
       }
     },
+    answers: {
+        1: {
+            id: 1,
+            body: "Both",
+            answererId: 55
+        },
+        2: {
+            id: 2,
+            body: "Self-Enlightenment",
+            answererId: 9
+        }
+    },
+    comments: {
+        1: {
+            id: 1,
+            body: "Nahhh, learn assembly",
+            commenterId: 55
+        },
+        2: {
+            id: 2,
+            body: "Climb a tree",
+            commenterId: 9
+        }
+    },
+    topics: {
+        1: {
+            id: 1,
+            name: "Coding",
+            questionId: 1
+        },
+        2: {
+            id: 2,
+            name: "Boredom",
+            questionId: 3
+        }
+    },
   },
   ui: {
     loading: true/false
