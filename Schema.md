@@ -33,7 +33,7 @@
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `body  `      | string    | not null
-`question id  `      | integer    | not null, indexed, foreign key
+`question_id  `      | integer    | not null, indexed, foreign key
 `answerer_id`           | integer    | not null, indexed, foreign key
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
@@ -60,7 +60,8 @@
 **column name**     | **data type** | **details**
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`question id  `      | integer    | not null, indexed, foreign key
+`name `             | string   | not null
+`question_id  `      | integer    | not null, indexed, foreign key
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
