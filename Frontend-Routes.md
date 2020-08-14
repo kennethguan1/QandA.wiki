@@ -27,16 +27,9 @@ The following routes, defined in App, will render components between NavBar and 
         * `AnswerForm`
 * `/questions/:questionId/edit`
     * `QuestionForm`
-* `/answers/new`
-    * `QuestionForm`
 * `/answers/:answerId`
     * `AnswerShow`
+        * `CommentIndex`
         * `CommentForm`
 * `/questions/:answerId/edit`
     * `AnswerForm`
-* `/comments/new`
-    * `CommentForm`
-* `/comments/:commentId`
-    * `CommentShow`
-* `/comments/:commentId/edit`
-    * `CommentForm`
