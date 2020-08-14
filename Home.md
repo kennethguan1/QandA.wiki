@@ -2,6 +2,8 @@ Welcome to the QandA wiki!
 
 # QandA Design Documents
 
+[QandA](https://github.com/kennethguan1/QandA/wiki)
+
 * [MVP List](https://github.com/kennethguan1/QandA/wiki/MVP-List)
 
 * [Schema](https://github.com/kennethguan1/QandA/wiki/Schema)
