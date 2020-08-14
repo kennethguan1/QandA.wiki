@@ -13,19 +13,13 @@
 * `DELETE /api/session` - log out
 
 ### `questions`
-* `GET /api/questions` - returns question
+* `GET /api/questions` - returns questions
 * `GET /api/questions/:id` - returns question
 * `POST /api/questions` - creates a question
 * `PATCH /api/questions/:id` - edit a question
 * `DELETE /api/questions/:id` - remove a question
 
 ### `comments`
-* `POST /api/:question_id/comments` - creates a comment
-* `PATCH /api/:question_id/comments` - edits a comment
-* `DELETE /api/:question_id/comments` - deletes a comment
-
-### `topics`
-* `GET /api/topic` - returns topic
-* `GET /api/topic/:id` - returns topic
-* `POST /api/topic` - creates a topic
-* `DELETE /api/topic/:id` - remove a topic
+* `POST /api/:answer_id/comments` - creates a comment
+* `PATCH /api/:answer_id/comments` - edits a comment
+* `DELETE /api/:answer_id/comments` - deletes a comment
