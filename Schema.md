@@ -54,7 +54,7 @@
 `updated_at`      | datetime  | not null
 
  * commenter_id references `users`
- * index on `[:commenter_id, :answer_id], unique: true`
+ * index on `[:commenter_id, :answer_id]`
 
 ## `topics`
 
@@ -67,4 +67,4 @@
 `updated_at`      | datetime  | not null
 
  * question_id references `questions`
- * index on `question_id, unique: true`
+ * index on `question_id`
