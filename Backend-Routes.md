@@ -19,6 +19,11 @@
 * `PATCH /api/questions/:id` - edit a question
 * `DELETE /api/questions/:id` - remove a question
 
+### `answers`
+* `POST /api/answers` - creates an answer
+* `PATCH /api/answers/:id` - edits an answer
+* `DELETE /api/answers/:id` - deletes an answer
+
 ### `comments`
 * `POST /api/:answer_id/comments` - creates a comment
 * `PATCH /api/:answer_id/comments` - edits a comment
