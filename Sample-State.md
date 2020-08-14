@@ -7,19 +7,19 @@
         id: 1,
         body: "Should I learn javascript or ruby?",
         authorId: 9,
-        answererIds: [55],
+        answerIds: [55],
       },
       2: {
         id: 2,
         body: "What SSD should I buy?",
         authorId: 55,
-        answererIds: [],
+        answerIds: [],
       },
       3: {
         id: 3,
         body: "What should I do during quarantine?",
         authorId: 55,
-        answererIds: [9],
+        answerIds: [9],
       }
     },
     users: {
