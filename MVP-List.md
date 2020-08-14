@@ -9,7 +9,7 @@ QandA is a clone of Quora where users can ask and answer questions as well as co
 
 ## 3. Production README (1 Day)
 
-## 4. Questions (2 Days)
+## 4. Questions (CRUD) (2 Days)
  * Users should be able to create, read, update and delete questions
  * Users should be able to add questions anonymously
 
