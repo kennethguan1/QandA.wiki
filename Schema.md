@@ -1,4 +1,4 @@
-## users
+## `users`
 
 **column name**     | **data type** | **details**
 ----------------|-----------|-----------------------
@@ -14,20 +14,21 @@
  * index on `email, unique: true`
  * index on `session_token, unique: true`
 
-## questions
+## `questions`
 
 **column name**     | **data type** | **details**
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`body  `      | string    | not null
-`author_id`           | integer    | not null, indexed, foreign key
+`title`           | string   | not null
+`body  `          | string    | not null
+`author_id`       | integer    | not null, indexed, foreign key
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
  * author_id references `users`
  * index on `author_id`
 
-## answers
+## `answers`
 
 **column name**     | **data type** | **details**
 ----------------|-----------|-----------------------
@@ -41,7 +42,7 @@
  * answerer_id references `users`
  * index on `[:question_id, :answerer_id], unique: true`
 
-## comments
+## `comments`
 
 **column name**     | **data type** | **details**
 ----------------|-----------|-----------------------
@@ -55,7 +56,7 @@
  * commenter_id references `users`
  * index on `[:commenter_id, :answer_id], unique: true`
 
-## topics
+## `topics`
 
 **column name**     | **data type** | **details**
 ----------------|-----------|-----------------------
