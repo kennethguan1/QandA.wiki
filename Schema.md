@@ -39,7 +39,7 @@
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
- * answerer_id references `users`
+ * `answerer_id` references `users`
  * index on `[:question_id, :answerer_id], unique: true`
 
 ## `comments`
@@ -53,18 +53,5 @@
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
- * commenter_id references `users`
+ * `commenter_id` references `users`
  * index on `[:commenter_id, :answer_id]`
-
-## `topics`
-
-**column name**     | **data type** | **details**
-----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`name `             | string   | not null
-`question_id  `      | integer    | not null, indexed, foreign key
-`created_at`      | datetime  | not null
-`updated_at`      | datetime  | not null
-
- * question_id references `questions`
- * index on `question_id`
