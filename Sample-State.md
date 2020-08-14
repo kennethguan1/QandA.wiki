@@ -60,18 +60,6 @@
             commenterId: 9
         }
     },
-    topics: {
-        1: {
-            id: 1,
-            name: "Coding",
-            questionId: 1
-        },
-        2: {
-            id: 2,
-            name: "Boredom",
-            questionId: 3
-        }
-    },
   },
   ui: {
     loading: true/false
