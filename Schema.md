@@ -28,27 +28,13 @@
  * author_id references `users`
  * index on `author_id`
 
-## `answers`
-
-**column name**     | **data type** | **details**
-----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`body  `      | string    | not null
-`question_id  `      | integer    | not null, indexed, foreign key
-`answerer_id`           | integer    | not null, indexed, foreign key
-`created_at`      | datetime  | not null
-`updated_at`      | datetime  | not null
-
- * `answerer_id` references `users`
- * index on `[:question_id, :answerer_id], unique: true`
-
 ## `comments`
 
 **column name**     | **data type** | **details**
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `body  `      | string    | not null
-`answer_id`           | integer    | not null, indexed, foreign key
+`question_id`           | integer    | not null, indexed, foreign key
 `commenter_id`           | integer    | not null, indexed, foreign key
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
