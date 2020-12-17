@@ -24,7 +24,7 @@
 * `PATCH /api/answers/:id` - edits an answer
 * `DELETE /api/answers/:id` - deletes an answer
 
-### `comments`
+### `replies`
 * `POST /api/:answer_id/comments` - creates a comment
 * `PATCH /api/:answer_id/comments` - edits a comment
 * `DELETE /api/:answer_id/comments` - deletes a comment
